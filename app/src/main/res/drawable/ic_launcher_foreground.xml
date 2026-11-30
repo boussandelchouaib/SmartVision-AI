@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Coins du viseur -->
+    <path
+        android:pathData="M32,46 L32,32 L46,32"
+        android:strokeColor="#FF00E5A0"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M62,32 L76,32 L76,46"
+        android:strokeColor="#FF00E5A0"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M32,62 L32,76 L46,76"
+        android:strokeColor="#FF00E5A0"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M62,76 L76,76 L76,62"
+        android:strokeColor="#FF00E5A0"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Oeil / objectif -->
+    <path
+        android:pathData="M54,54m-13,0a13,13 0 1,0 26,0a13,13 0 1,0 -26,0"
+        android:strokeColor="#FF38BDF8"
+        android:strokeWidth="3" />
+    <path
+        android:pathData="M54,54m-6,0a6,6 0 1,0 12,0a6,6 0 1,0 -12,0"
+        android:fillColor="#FFE6FFF7" />
+</vector>
