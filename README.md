@@ -137,8 +137,8 @@ Full instructions and troubleshooting: [docs/INSTALLATION.md](docs/INSTALLATION.
 
 <table>
   <tr>
-    <td align="center"><b>Home screen</b><br><img src="docs/screenshots/home.png" width="230" alt="Home screen"></td>
-    <td align="center"><b>About dialog</b><br><img src="docs/screenshots/about.png" width="230" alt="About dialog"></td>
+    <td align="center"><b>Home screen</b><br><img src="docs/screenshots/home.jpg" width="230" alt="Home screen"></td>
+    <td align="center"><b>About dialog</b><br><img src="docs/screenshots/about.jpg" width="230" alt="About dialog"></td>
   </tr>
 </table>
 
@@ -146,9 +146,9 @@ Full instructions and troubleshooting: [docs/INSTALLATION.md](docs/INSTALLATION.
 
 <table>
   <tr>
-    <td align="center"><b>1. Import an image</b><br><img src="docs/screenshots/mode1-gallery.png" width="230" alt="Mode 1: image from the gallery"></td>
-    <td align="center"><b>2. Take a photo</b><br><img src="docs/screenshots/mode2-photo.png" width="230" alt="Mode 2: photo taken with the camera"></td>
-    <td align="center"><b>3. Live camera</b><br><img src="docs/screenshots/mode3-live.png" width="230" alt="Mode 3: live camera detection"></td>
+    <td align="center"><b>1. Import an image</b><br><img src="docs/screenshots/mode1-gallery.jpg" width="230" alt="Mode 1: image from the gallery"></td>
+    <td align="center"><b>2. Take a photo</b><br><img src="docs/screenshots/mode2-photo.jpg" width="230" alt="Mode 2: photo taken with the camera"></td>
+    <td align="center"><b>3. Live camera</b><br><img src="docs/screenshots/mode3-live.jpg" width="230" alt="Mode 3: live camera detection"></td>
   </tr>
 </table>
 
